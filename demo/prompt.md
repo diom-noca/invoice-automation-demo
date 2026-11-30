@@ -1,0 +1,1 @@
+Create a public invoice page. Prefill seller Northwind Labs and customer Harbor Analytics GmbH, invoice INV-2026-0142, two line items, an approval status, calculated totals, and a Download button for the PDF. No login and no ERP.

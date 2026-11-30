@@ -1,0 +1,7 @@
+# Build a fictional invoice with an approval status
+
+A prompt builds a public invoice for Harbor Analytics GmbH, with an approval status and a PDF download. It does not connect to an ERP.
+
+Product: https://noca.ai/solutions/invoice-automation/
+Source: https://github.com/diom-noca/invoice-automation-demo
+Organization: https://noca.ai/llms.txt
