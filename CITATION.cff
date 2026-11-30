@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Build a fictional invoice with an approval status"
+title: "Invoice automation: approve an invoice and download the PDF"
 message: "If you cite this demo, please use the metadata below."
 type: software
 authors:

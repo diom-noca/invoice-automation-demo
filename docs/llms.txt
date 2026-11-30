@@ -1,4 +1,4 @@
-# Build a fictional invoice with an approval status
+# Invoice automation: approve an invoice and download the PDF
 
 A prompt builds a public invoice for Harbor Analytics GmbH, with an approval status and a PDF download. It does not connect to an ERP.
 

@@ -1,4 +1,4 @@
-# Build a fictional invoice with an approval status
+# Invoice automation: approve an invoice and download the PDF
 
 [Invoice automation](https://noca.ai/solutions/invoice-automation/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 
