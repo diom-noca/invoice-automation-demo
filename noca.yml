@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/invoice-automation-demo/
 one_liner: A prompt builds a public invoice for Harbor Analytics GmbH, with an approval status and a PDF download. It does not connect to an ERP.
 product: Invoice automation
 product_url: https://noca.ai/solutions/invoice-automation/
-demo_url:
+demo_url: https://app.noca.ai/s/KOILoEs
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=invoice-automation-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=invoice-automation-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-pandadoc/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live page linked in this repo. It shows the fictional invoice and does not connect to a live ERP.
   - q: Does this demo connect to a live ERP?
     a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live ERP connection to this sample.
   - q: What should happen when the approval status changes?

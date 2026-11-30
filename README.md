@@ -6,7 +6,7 @@
 
 The page shows invoice INV-2026-0142 from Northwind Labs to Harbor Analytics GmbH, with two line items, calculated totals, and an approval status. The Download button saves the PDF. It does not sign in to an ERP.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/KOILoEs.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change the approval status and download the invoice PDF.
+1. Open the live demo: https://app.noca.ai/s/KOILoEs
+2. Change the approval status and download the invoice PDF.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=invoice-automation-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public invoice page. Prefill seller Northwind Labs and customer Harbor 
 
 ## How it works
 
-The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional invoice and does not connect to a live ERP.
 
 ### Does this demo connect to a live ERP?
 
